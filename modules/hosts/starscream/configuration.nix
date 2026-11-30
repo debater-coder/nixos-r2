@@ -253,7 +253,7 @@
             hyperref
           ]
         ))
-        seer
+        btop
       ];
 
       programs.firefox = {
