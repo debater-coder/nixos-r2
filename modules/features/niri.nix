@@ -102,7 +102,7 @@
               scale 2.0
             }
             output "Dell Inc. DELL P2725DE 3G6N5M4" {
-              scale 2.0
+              scale 1.5
             }
           '';
 
