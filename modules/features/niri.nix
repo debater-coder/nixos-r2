@@ -1,7 +1,7 @@
 { self, inputs, ... }:
 {
   flake.nixosModules.niri =
-    { pkgs, lib, ... }:
+    { pkgs, ... }:
     {
       programs.niri = {
         enable = true;
@@ -99,6 +99,9 @@
             }
             output "Dell Inc. DELL S2721QS DV61N43"  {
               position x=-3840 y=0
+              scale 2.0
+            }
+            output "Dell Inc. DELL P2725DE 3G6N5M4" {
               scale 2.0
             }
           '';
