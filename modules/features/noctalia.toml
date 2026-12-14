@@ -1,6 +1,6 @@
 [bar.widgets]
 capsule = true
-center = [ "widget", "date", "bar" ]
+center = ["widget", "date", "bar", "status"]
 concave_edge_corners = false
 end = [
     "privacy",
@@ -12,11 +12,11 @@ end = [
     "brightness",
     "battery",
     "control-center",
-    "session"
+    "session",
 ]
 margin_ends = 0
 radius = 0
-start = [ "workspaces", "cpu", "ram", "sysmon", "active_window" ]
+start = ["workspaces", "cpu", "ram", "sysmon", "active_window"]
 
 [control_center.media]
 show_visualizer = false
@@ -25,22 +25,22 @@ show_visualizer = false
 enabled = false
 
 [idle]
-behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+behavior_order = ["lock", "screen-off", "lock-and-suspend"]
 
-    [idle.behavior.lock]
-    action = "lock"
-    enabled = true
-    timeout = 600.0
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 600.0
 
-    [idle.behavior.lock-and-suspend]
-    action = "lock_and_suspend"
-    enabled = false
-    timeout = 900.0
+[idle.behavior.lock-and-suspend]
+action = "lock_and_suspend"
+enabled = false
+timeout = 900.0
 
-    [idle.behavior.screen-off]
-    action = "screen_off"
-    enabled = true
-    timeout = 660.0
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 660.0
 
 [location]
 auto_locate = true
@@ -53,142 +53,358 @@ widget_order = [
     "lockscreen-login-box@DP-3",
     "lockscreen-login-box@DP-4",
     "lockscreen-widget-0000000000000001",
-    "lockscreen-widget-0000000000000002"
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-widget-0000000000000004",
+    "lockscreen-widget-0000000000000005",
+    "lockscreen-widget-0000000000000006",
+    "lockscreen-login-box@DP-1",
+    "lockscreen-login-box@DP-2",
+    "lockscreen-login-box@DP-5",
+    "lockscreen-login-box@DP-6",
+    "lockscreen-login-box@HDMI-A-1",
 ]
 
-    [lockscreen_widgets.grid]
-    cell_size = 16
-    major_interval = 4
-    visible = true
+[lockscreen_widgets.grid]
+cell_size = 16
+major_interval = 4
+visible = true
 
-    [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 960.0
-    cy = 943.5
-    output = "DP-3"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "login_box"
+[lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+box_height = 196.0
+box_width = 810.0
+cx = 853.5
+cy = 814.40008544921875
+output = "DP-1"
+placement_height = 960.0
+placement_width = 1707.0
+rotation = 0.0
+type = "login_box"
 
-        [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
+[lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
 
-    [lockscreen_widgets.widget."lockscreen-login-box@DP-4"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 960.0
-    cy = 943.5
-    output = "DP-4"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "login_box"
+[lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+box_height = 196.0
+box_width = 810.0
+cx = 1280.0
+cy = 1221.60009765625
+output = "DP-2"
+placement_height = 1440.0
+placement_width = 2560.0
+rotation = 0.0
+type = "login_box"
 
-        [lockscreen_widgets.widget."lockscreen-login-box@DP-4".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
+[lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
 
-    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 732.0
-    cy = 732.0
-    output = "eDP-1"
-    placement_height = 914.0
-    placement_width = 1463.0
-    rotation = 0.0
-    type = "login_box"
+[lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
+box_height = 196.0
+box_width = 810.0
+cx = 960.0
+cy = 943.5
+output = "DP-3"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
 
-        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
+[lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
 
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 0.0
-    box_width = 0.0
-    cx = 1159.0
-    cy = 751.0
-    output = "DP-4"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "clock"
+[lockscreen_widgets.widget."lockscreen-login-box@DP-4"]
+box_height = 196.0
+box_width = 810.0
+cx = 960.0
+cy = 943.5
+output = "DP-4"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
 
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
-        clock_style = "digital"
-        format = "{:%l:%M:%S %P}"
+[lockscreen_widgets.widget."lockscreen-login-box@DP-4".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
 
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-    box_height = 48.0
-    box_width = 208.0
-    cx = 664.0
-    cy = 770.0
-    output = "DP-4"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "clock"
+[lockscreen_widgets.widget."lockscreen-login-box@DP-5"]
+box_height = 196.0
+box_width = 810.0
+cx = 960.0
+cy = 898.0
+output = "DP-5"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
 
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
-        format = "{:%a %d %b %Y}"
+[lockscreen_widgets.widget."lockscreen-login-box@DP-5".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-6"]
+box_height = 196.0
+box_width = 810.0
+cx = 960.0
+cy = 898.0
+output = "DP-6"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-6".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+box_height = 196.0
+box_width = 810.0
+cx = 960.0
+cy = 1018.0
+output = "HDMI-A-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+box_height = 196.0
+box_width = 810.0
+cx = 732.0
+cy = 732.0
+output = "eDP-1"
+placement_height = 914.0
+placement_width = 1463.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+box_height = 0.0
+box_width = 0.0
+cx = 1168.0
+cy = 746.0
+output = "DP-4"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+clock_style = "digital"
+font_family = "JetBrainsMono Nerd Font"
+format = "{:%l:%M:%S %P}"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+box_height = 48.0
+box_width = 208.0
+cx = 659.0
+cy = 769.5
+output = "DP-4"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+format = "{:%a %d %b %Y}"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+box_height = 0.0
+box_width = 0.0
+cx = 1168.0
+cy = 747.5
+output = "DP-3"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
+clock_style = "digital"
+font_family = "JetBrainsMono Nerd Font"
+format = "{:%l:%M:%S %P}"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
+box_height = 0.0
+box_width = 0.0
+cx = 939.5
+cy = 530.0
+output = "eDP-1"
+placement_height = 914.0
+placement_width = 1463.0
+rotation = 0.0
+type = "clock"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
+clock_style = "digital"
+font_family = "JetBrainsMono Nerd Font"
+format = "{:%l:%M:%S %P}"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000005]
+box_height = 48.0
+box_width = 208.0
+cx = 659.0
+cy = 771.0
+output = "DP-3"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000005.settings]
+format = "{:%a %d %b %Y}"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000006]
+box_height = 48.0
+box_width = 208.0
+cx = 431.0
+cy = 553.0
+output = "eDP-1"
+placement_height = 914.0
+placement_width = 1463.0
+rotation = 0.0
+type = "clock"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000006.settings]
+format = "{:%a %d %b %Y}"
 
 [nightlight]
 enabled = true
 
+[plugin_settings."pozzoo/hassio"]
+entity_manager_placement = "attached"
+ha_url = "http://192.168.0.24:8123"
+shortcut_entity_1 = "light.nook_fan"
+shortcut_entity_2 = "fan.nook_fan"
+
 [plugins]
-enabled = [ "noctalia/timer", "thepunkoff/pomodoro" ]
+enabled = ["noctalia/timer", "thepunkoff/pomodoro", "pozzoo/hassio"]
 
 [shell]
 clipboard_enabled = false
 clipboard_keep_from_closed_apps = false
 
-    [shell.launcher.providers.session]
-    global = true
+[shell.launcher.providers.session]
+global = true
 
-    [shell.launcher.providers.windows]
-    global = true
+[shell.launcher.providers.windows]
+global = true
 
 [theme]
 community_palette = "GitHub Dark"
@@ -197,20 +413,20 @@ source = "community"
 [wallpaper]
 directory = "/home/hamzah/nixos-config/hosts/starscream/home"
 
-    [wallpaper.default]
-    path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
+[wallpaper.default]
+path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
 
-    [wallpaper.last]
-    path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
+[wallpaper.last]
+path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
 
-    [wallpaper.monitors.DP-3]
-    path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
+[wallpaper.monitors.DP-3]
+path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
 
-    [wallpaper.monitors.DP-4]
-    path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
+[wallpaper.monitors.DP-4]
+path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
 
-    [wallpaper.monitors.eDP-1]
-    path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
+[wallpaper.monitors.eDP-1]
+path = "/home/hamzah/nixos-config/hosts/starscream/home/wallpaper.jpg"
 
 [widget.active_window]
 title_scroll = "on_hover"
@@ -231,6 +447,9 @@ show_label = false
 [widget.ram]
 capsule = false
 show_value = false
+
+[widget.status]
+type = "pozzoo/hassio:status"
 
 [widget.sysmon]
 capsule = false
