@@ -150,6 +150,10 @@
 
       nixpkgs.config.allowUnfree = true;
 
+      virtualisation.waydroid.enable = true;
+      # Newer kernel versions may need
+      virtualisation.waydroid.package = pkgs.waydroid-nftables;
+
       # List packages installed in system profile. To search, run:
       # $ nix search wget
       environment.systemPackages = with pkgs; [
